@@ -1,0 +1,26 @@
+# AI Prompt Generator Requirements
+# Python 3.7+ required
+
+# Core dependencies
+# The following packages are typically included with Python:
+# - tkinter (GUI framework)
+# - json (data handling)
+# - logging (error logging)
+# - random (random selections)
+# - datetime (timestamps)
+# - pathlib (file paths)
+# - threading (background tasks)
+
+# No external packages are required for basic functionality
+# All dependencies are part of Python's standard library
+
+# Optional development dependencies (uncomment if needed):
+# pytest>=6.0.0        # For running tests
+# black>=21.0.0         # For code formatting  
+# flake8>=3.8.0         # For code linting
+# mypy>=0.910           # For type checking
+# pre-commit>=2.15.0    # For git hooks
+
+# Installation:
+# Simply run: python enhanced_prompt_generator.py
+# No pip install needed!
